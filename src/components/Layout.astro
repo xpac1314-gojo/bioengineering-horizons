@@ -10,6 +10,7 @@ import {
 } from 'lucide-react'
 import { labels, names, href, base, cfg, navKey, type Lang } from '../lib/ui'
 import '../styles/site.css'
+import UniversityLink from './UniversityLink.astro'
 const {
   lang,
   path = '',
@@ -138,6 +139,7 @@ const t = labels[lang],
     <main>
       <slot />
     </main>
+    <UniversityLink {lang} />
     <footer>
       <div class="shell foot">
         <section>

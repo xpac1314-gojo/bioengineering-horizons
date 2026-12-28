@@ -1,0 +1,49 @@
+---
+import { ArrowUpRight } from 'lucide-react'
+import { base, cfg, type Lang } from '../lib/ui'
+
+const { lang } = Astro.props as { lang: Lang }
+const university = {
+  kk: ['Әл-Фараби атындағы Қазақ ұлттық университеті', 'Университеттің ресми сайты'],
+  zh: ['阿法拉比哈萨克国立大学', '大学官方网站'],
+  en: ['Al-Farabi Kazakh National University', 'Official university website'],
+}[lang]
+---
+
+<aside class="shell university" aria-label={university[1]}>
+  <a href={cfg.footer.university} target="_blank" rel="noopener noreferrer">
+    <img src={base + 'assets/brand/farabi-logo-crop.png'} width="64" height="72" alt="" />
+    <div class="identity">
+      <span>{university[1]}</span>
+      <strong>{university[0]}</strong>
+    </div>
+    <span class="destination">{new URL(cfg.footer.university).hostname} <ArrowUpRight size={18} /></span>
+  </a>
+</aside>
+
+<style>
+  .university { margin-block: 36px 0; }
+  a {
+    display: grid;
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px clamp(16px, 3vw, 36px);
+    border: 1px solid var(--border);
+    border-inline-start: 4px solid var(--primary);
+    border-radius: 6px;
+    background: var(--tint);
+    color: var(--ink);
+  }
+  img { display: block; }
+  .identity { display: grid; gap: 4px; }
+  .identity span { color: var(--muted); font-size: 13px; }
+  strong { font: 600 clamp(19px, 2vw, 28px)/1.25 var(--serif); }
+  .destination { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+  a:hover .destination, a:focus-visible .destination { text-decoration: underline; }
+  @media (max-width: 700px) {
+    a { grid-template-columns: auto minmax(0, 1fr); gap: 6px 14px; }
+    img { grid-row: span 2; width: 56px; height: auto; }
+    .destination { grid-column: 2; font-size: 13px; }
+  }
+</style>
