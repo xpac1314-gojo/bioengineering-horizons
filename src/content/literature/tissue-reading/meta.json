@@ -1,0 +1,48 @@
+{
+  "id": "tissue-reading",
+  "status": "published",
+  "title": {
+    "kk": "Тіннің қызметін түсіну",
+    "zh": "从功能理解组织工程",
+    "en": "Reading tissue through function"
+  },
+  "original": "Tissue engineering",
+  "authors": [
+    "R. Langer",
+    "J. P. Vacanti"
+  ],
+  "area": "tissue",
+  "type": "review",
+  "kind": "student-commentary",
+  "journal": "Science",
+  "date": "1993-05-14",
+  "added": "2026-12-28",
+  "doi": "10.1126/science.8493529",
+  "source": "https://doi.org/10.1126/science.8493529",
+  "volume": "260",
+  "issue": "5110",
+  "pages": "920–926",
+  "license": "unconfirmed",
+  "oa": "unknown",
+  "cover": "assets/categories/category-tissue.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Tissue Engineering"
+  ],
+  "terms": [
+    "tissue",
+    "scaffold",
+    "extracellular-matrix",
+    "collagen",
+    "biomaterial"
+  ],
+  "featured": false,
+  "abstract": {
+    "kk": "Авторлар зақымдалған тіннің қызметін қалпына келтіру мәселесін сипаттайды.",
+    "zh": "作者从恢复受损组织功能的目标出发，讨论生物学与工程学如何相遇。",
+    "en": "The authors examine how biology and engineering meet in the effort to restore tissue function."
+  }
+}

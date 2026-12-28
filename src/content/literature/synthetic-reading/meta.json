@@ -1,0 +1,47 @@
+{
+  "id": "synthetic-reading",
+  "status": "published",
+  "title": {
+    "kk": "Биологиядағы модульдер",
+    "zh": "生物学中的模块化思维",
+    "en": "Thinking in biological modules"
+  },
+  "original": "Foundations for engineering biology",
+  "authors": [
+    "Drew Endy"
+  ],
+  "area": "synthetic",
+  "type": "review",
+  "kind": "student-commentary",
+  "journal": "Nature",
+  "date": "2005-11-24",
+  "added": "2026-12-28",
+  "doi": "10.1038/nature04342",
+  "source": "https://doi.org/10.1038/nature04342",
+  "volume": "438",
+  "issue": "7067",
+  "pages": "449–453",
+  "license": "unconfirmed",
+  "oa": "unknown",
+  "cover": "assets/categories/category-synthetic.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Synthetic Biology"
+  ],
+  "terms": [
+    "feedback",
+    "model",
+    "module",
+    "regulation",
+    "transcription"
+  ],
+  "featured": true,
+  "abstract": {
+    "kk": "Шолу биологиялық жүйені сипаттауда стандарттар мен абстракцияның рөлін талдайды.",
+    "zh": "这篇综述讨论标准化与抽象如何帮助描述复杂的生物系统。",
+    "en": "This review considers how standards and abstraction help describe complex biological systems."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "brand": {
+    "name": "BIOHORIZONS",
+    "version": "V1.0.0"
+  },
+  "languages": {
+    "default": "kk",
+    "enabled": ["kk", "zh", "en"]
+  },
+  "home": {
+    "featured": 3,
+    "recent": 4
+  },
+  "navigation": {
+    "links": ["", "library", "areas", "lexicon", "about"]
+  },
+  "dna": {
+    "period": 24
+  },
+  "library": {
+    "pageSize": 12
+  },
+  "reader": {
+    "fontSize": 18
+  },
+  "search": {
+    "delay": 150,
+    "history": 10
+  },
+  "collection": {
+    "recent": 20
+  },
+  "lexicon": {
+    "daily": true
+  },
+  "footer": {
+    "university": "https://farabi.university/"
+  },
+  "seo": {
+    "name": "Bioengineering Horizons"
+  }
+}

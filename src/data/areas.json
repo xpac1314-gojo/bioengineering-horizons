@@ -1,0 +1,50 @@
+[
+  {
+    "id": "genetics",
+    "name": {
+      "kk": "Гендік инженерия",
+      "zh": "基因工程",
+      "en": "Genetic Engineering"
+    }
+  },
+  {
+    "id": "cell",
+    "name": {
+      "kk": "Жасушалық инженерия",
+      "zh": "细胞工程",
+      "en": "Cell Engineering"
+    }
+  },
+  {
+    "id": "synthetic",
+    "name": {
+      "kk": "Синтетикалық биология",
+      "zh": "合成生物学",
+      "en": "Synthetic Biology"
+    }
+  },
+  {
+    "id": "protein",
+    "name": {
+      "kk": "Ақуыз инженериясы",
+      "zh": "蛋白质工程",
+      "en": "Protein Engineering"
+    }
+  },
+  {
+    "id": "bioinformatics",
+    "name": {
+      "kk": "Биоинформатика",
+      "zh": "生物信息学",
+      "en": "Bioinformatics"
+    }
+  },
+  {
+    "id": "tissue",
+    "name": {
+      "kk": "Тін инженериясы",
+      "zh": "组织工程",
+      "en": "Tissue Engineering"
+    }
+  }
+]

@@ -1,0 +1,22 @@
+---
+import { base, names } from '../lib/ui'
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>404 · BIOHORIZONS</title>
+  </head>
+  <body style="text-align:center;padding:10vh;font-family:system-ui">
+    <img src={base + 'assets/illustrations/error-404.svg'} width="120" alt="" />
+    <h1>404</h1>
+    <p>Бет табылмады · 页面未找到 · Page not found</p>
+    {Object.entries(names).map(([l, n]) => (
+      <p>
+        <a href={base + l + '/'}>{n}</a>
+      </p>
+    ))}
+  </body>
+</html>

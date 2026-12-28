@@ -1,0 +1,54 @@
+{
+  "id": "protein-reading",
+  "status": "published",
+  "title": {
+    "kk": "Ақуыз құрылымдарының мұрағаты",
+    "zh": "如何阅读蛋白质结构档案",
+    "en": "Inside the Protein Data Bank"
+  },
+  "original": "The Protein Data Bank",
+  "authors": [
+    "Helen M. Berman",
+    "John Westbrook",
+    "Zukang Feng",
+    "Gary Gilliland",
+    "T. N. Bhat",
+    "Helge Weissig",
+    "Ilya N. Shindyalov",
+    "Philip E. Bourne"
+  ],
+  "area": "protein",
+  "type": "resource",
+  "kind": "student-commentary",
+  "journal": "Nucleic Acids Research",
+  "date": "2000-01-01",
+  "added": "2026-12-28",
+  "doi": "10.1093/nar/28.1.235",
+  "source": "https://doi.org/10.1093/nar/28.1.235",
+  "volume": "28",
+  "issue": "1",
+  "pages": "235–242",
+  "license": "unconfirmed",
+  "oa": "open",
+  "cover": "assets/categories/category-protein.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Protein Engineering"
+  ],
+  "terms": [
+    "protein",
+    "residue",
+    "domain",
+    "enzyme",
+    "ligand"
+  ],
+  "featured": false,
+  "abstract": {
+    "kk": "Құрылымдық мұрағат координаттар мен тәжірибе сипаттамаларын бірге сақтайды.",
+    "zh": "结构档案把坐标与实验背景放在一起，使不同团队能够比较分子结构。",
+    "en": "A structural archive pairs coordinates with experimental context so that researchers can compare molecular structures."
+  }
+}

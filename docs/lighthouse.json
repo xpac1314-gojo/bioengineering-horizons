@@ -1,0 +1,16 @@
+{
+  "url": "http://127.0.0.1:4394/en/",
+  "measuredAt": "2026-12-28T22:21:01.017Z",
+  "version": "13.9.1",
+  "formFactor": "mobile",
+  "categories": {
+    "performance": 100,
+    "accessibility": 100
+  },
+  "metrics": {
+    "largest-contentful-paint": "1.9 s",
+    "total-blocking-time": "0 ms",
+    "cumulative-layout-shift": "0.001"
+  },
+  "accessibilityIssues": []
+}

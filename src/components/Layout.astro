@@ -1,0 +1,315 @@
+---
+import {
+  Search,
+  Bookmark,
+  Sun,
+  Menu,
+  ChevronDown,
+  ArrowUpRight,
+  Globe2,
+} from 'lucide-react'
+import { labels, names, href, base, cfg, navKey, type Lang } from '../lib/ui'
+import '../styles/site.css'
+const {
+  lang,
+  path = '',
+  title,
+  desc,
+  article,
+} = Astro.props as {
+  lang: Lang
+  path?: string
+  title: string
+  desc?: string
+  article?: any
+}
+const t = labels[lang],
+  url = new URL(href(lang, path), Astro.site)
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{title} · {cfg.seo.name}</title>
+    <meta name="description" content={desc || t.slogan} />
+    <link rel="icon" href={base + 'assets/brand/logo.svg'} />
+    <link rel="canonical" href={url} />
+    {Object.keys(names).map((l) => (
+      <link
+        rel="alternate"
+        hreflang={l}
+        href={new URL(href(l as Lang, path), Astro.site)}
+      />
+    ))}
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={desc || t.slogan} />
+    <meta property="og:type" content={article ? 'article' : 'website'} />
+    <meta property="og:url" content={url} />
+    <meta
+      property="og:image"
+      content={
+        new URL(
+          base + (article?.cover || 'assets/hero/hero-dna.webp'),
+          Astro.site,
+        )
+      }
+    />
+    {article && (
+      <script
+        type="application/ld+json"
+        set:html={JSON.stringify({
+          '@context': 'https://schema.org',
+          '@type': 'Article',
+          headline: title,
+          inLanguage: lang,
+          author: { '@type': 'Organization', name: cfg.brand.name },
+          isBasedOn: article.source,
+          datePublished: article.added,
+        }).replace(/</g, '\\u003c')}
+      />
+    )}
+    <script is:inline>
+      try {
+        document.documentElement.dataset.theme =
+          localStorage.getItem('bh.theme') || 'system'
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <header>
+      <div class="shell top">
+        <a class="brand" href={href(lang)}>
+          <img
+            src={base + 'assets/brand/logo.svg'}
+            width="42"
+            height="42"
+            alt=""
+          />
+          <span>
+            {cfg.brand.name}
+            <small>BIOENGINEERING HORIZONS</small>
+          </span>
+        </a>
+        <div class="actions">
+          <button class="searchToggle" data-search aria-label={t.search}>
+            <Search size={16} />
+            <span>{t.search}</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <a
+            class="icon"
+            href={href(lang, 'collection')}
+            aria-label={t.collection}
+          >
+            <Bookmark size={18} />
+          </a>
+          <button class="icon" data-open="settings" aria-label={t.theme}>
+            <Sun size={19} />
+          </button>
+          <button
+            class="langBtn"
+            data-open="language"
+            aria-label={lang.toUpperCase() + ' · ' + t.language}
+          >
+            <Globe2 size={16} />
+            {lang.toUpperCase()}
+            <ChevronDown size={13} />
+          </button>
+          <button class="icon mobileOnly" data-open="menu" aria-label={t.menu}>
+            <Menu />
+          </button>
+        </div>
+      </div>
+      <nav class="shell nav">
+        {cfg.navigation.links.map((p) => (
+          <a
+            aria-current={
+              p === path || (p && path.startsWith(p + '/')) ? 'page' : undefined
+            }
+            href={href(lang, p)}
+          >
+            {t[navKey(p)]}
+          </a>
+        ))}
+      </nav>
+    </header>
+    <main>
+      <slot />
+    </main>
+    <footer>
+      <div class="shell foot">
+        <section>
+          <div class="brand">
+            <img
+              src={base + 'assets/brand/logo.svg'}
+              width="35"
+              height="35"
+              alt=""
+            />
+            {cfg.brand.name}
+          </div>
+          <p>{t.slogan}</p>
+          <small>© BIOHORIZONS · {cfg.brand.version}</small>
+        </section>
+        <section>
+          <b>{t.menu}</b>
+          {cfg.navigation.links.slice(1).map((p) => (
+            <a href={href(lang, p)}>{t[navKey(p)]}</a>
+          ))}
+        </section>
+        <section>
+          <b>{t.resource}</b>
+          {[
+            ['PubMed', 'https://pubmed.ncbi.nlm.nih.gov/'],
+            ['Europe PMC', 'https://europepmc.org/'],
+            ['DOI.org', 'https://doi.org/'],
+            ['Al-Farabi KazNU', cfg.footer.university],
+          ].map(([n, u]) => (
+            <a href={u} target="_blank" rel="noopener noreferrer">
+              {n}
+              <ArrowUpRight size={12} />
+            </a>
+          ))}
+        </section>
+      </div>
+      <div class="shell legal">{t.note}</div>
+    </footer>
+    {['language', 'settings', 'menu', 'search'].map((id) => (
+      <dialog
+        id={id}
+        aria-label={
+          {
+            language: t.language,
+            settings: t.theme,
+            menu: t.menu,
+            search: t.search,
+          }[id]
+        }
+      >
+        <form method="dialog">
+          <button class="x" aria-label={t.close}>
+            ×
+          </button>
+        </form>
+        {id === 'language' && (
+          <>
+            <h2>{t.language}</h2>
+            {Object.entries(names).map(([l, n]) => (
+              <a
+                class="option"
+                data-lang={l}
+                href={href(l as Lang, path)}
+                lang={l}
+              >
+                {n}
+              </a>
+            ))}
+          </>
+        )}
+        {id === 'settings' && (
+          <>
+            <h2>{t.theme}</h2>
+            {['light', 'dark', 'system'].map((k) => (
+              <button class="option" data-theme-choice={k}>
+                {t[k]}
+              </button>
+            ))}
+          </>
+        )}
+        {id === 'menu' && (
+          <>
+            <h2>{t.menu}</h2>
+            {[...cfg.navigation.links, 'collection'].map((p) => (
+              <a class="option" href={href(lang, p)}>
+                {t[navKey(p)]}
+              </a>
+            ))}
+            <button data-open="language">{t.language}</button>{' '}
+            <button data-open="settings">{t.theme}</button>{' '}
+            <button data-search>{t.search}</button>
+          </>
+        )}
+        {id === 'search' && <div id="searchbox" data-lang={lang}></div>}
+      </dialog>
+    ))}
+    <script>
+      import { mountSearch } from '../lib/search-dialog'
+      import { base } from '../lib/ui'
+      document.addEventListener(
+        'error',
+        (event) => {
+          const img = event.target
+          if (img instanceof HTMLImageElement && !img.dataset.fallback) {
+            img.dataset.fallback = 'true'
+            img.src = base + 'assets/illustrations/paper-placeholder.svg'
+          }
+        },
+        true,
+      )
+      document
+        .querySelectorAll('[data-open],[data-search]')
+        .forEach((el) =>
+          el.addEventListener('click', () =>
+            openDialog(
+              el.hasAttribute('data-search')
+                ? 'search'
+                : el.getAttribute('data-open'),
+            ),
+          ),
+        )
+      function openDialog(id: string) {
+        document
+          .querySelectorAll('dialog[open]')
+          .forEach((d: HTMLDialogElement) => d.close())
+        const d = document.getElementById(id) as HTMLDialogElement
+        d.showModal()
+        if (id === 'search') mountSearch()
+      }
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+          e.preventDefault()
+          openDialog('search')
+        }
+      })
+      document.querySelectorAll('[data-theme-choice]').forEach(
+        (el: HTMLElement) =>
+          (el.onclick = () => {
+            document.documentElement.dataset.theme = el.dataset.themeChoice
+            try {
+              localStorage.setItem('bh.theme', el.dataset.themeChoice)
+            } catch {}
+            el.closest('dialog').close()
+          }),
+      )
+      document.querySelectorAll('[data-lang][href]').forEach(
+        (el: HTMLElement) =>
+          (el.onclick = () => {
+            try {
+              localStorage.setItem('bh.language', el.dataset.lang)
+            } catch {}
+          }),
+      )
+      document.querySelectorAll('dialog').forEach((d) =>
+        d.addEventListener('click', (e) => {
+          if (
+            e.target === d &&
+            !(
+              e.clientX >= d.getBoundingClientRect().left &&
+              e.clientX <= d.getBoundingClientRect().right &&
+              e.clientY >= d.getBoundingClientRect().top &&
+              e.clientY <= d.getBoundingClientRect().bottom
+            )
+          )
+            d.close()
+        }),
+      )
+      window.addEventListener(
+        'scroll',
+        () => document.body.classList.toggle('scrolled', scrollY > 50),
+        { passive: true },
+      )
+    </script>
+  </body>
+</html>

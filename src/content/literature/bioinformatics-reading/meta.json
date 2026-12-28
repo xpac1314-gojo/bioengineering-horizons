@@ -1,0 +1,51 @@
+{
+  "id": "bioinformatics-reading",
+  "status": "published",
+  "title": {
+    "kk": "Тізбектердің жергілікті ұқсастығы",
+    "zh": "怎样理解局部序列相似性",
+    "en": "Interpreting local similarity"
+  },
+  "original": "Basic local alignment search tool",
+  "authors": [
+    "S. F. Altschul",
+    "W. Gish",
+    "W. Miller",
+    "E. W. Myers",
+    "D. J. Lipman"
+  ],
+  "area": "bioinformatics",
+  "type": "article",
+  "kind": "student-commentary",
+  "journal": "Journal of Molecular Biology",
+  "date": "1990-10-05",
+  "added": "2026-12-28",
+  "doi": "10.1016/S0022-2836(05)80360-2",
+  "source": "https://doi.org/10.1016/S0022-2836(05)80360-2",
+  "volume": "215",
+  "issue": "3",
+  "pages": "403–410",
+  "license": "unconfirmed",
+  "oa": "unknown",
+  "cover": "assets/categories/category-bioinformatics.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Bioinformatics"
+  ],
+  "terms": [
+    "alignment",
+    "database",
+    "accession",
+    "annotation",
+    "homology"
+  ],
+  "featured": false,
+  "abstract": {
+    "kk": "Мақала толық тізбектің орнына ұқсас бөліктерді салыстыруды қарастырады.",
+    "zh": "局部比对关注序列中相似的区域。相似性未必覆盖整条序列。",
+    "en": "Local alignment focuses on similar regions, which need not span an entire sequence."
+  }
+}

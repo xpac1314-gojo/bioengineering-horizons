@@ -1,0 +1,546 @@
+[
+  {
+    "id": "dna",
+    "name": {
+      "kk": "ДНҚ",
+      "zh": "DNA",
+      "en": "DNA"
+    },
+    "definition": {
+      "kk": "Дезоксирибонуклеин қышқылы тұқымқуалаушылық ақпаратты сақтайды.",
+      "zh": "携带遗传信息的脱氧核糖核酸。",
+      "en": "Deoxyribonucleic acid stores hereditary information."
+    },
+    "area": "genetics",
+    "synonyms": [
+      "Дезоксирибонуклеин қышқылы",
+      "脱氧核糖核酸",
+      "Deoxyribonucleic acid"
+    ],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=DNA",
+    "related": ["gene"],
+    "papers": ["genetics-reading"]
+  },
+  {
+    "id": "gene",
+    "name": {
+      "kk": "Ген",
+      "zh": "基因",
+      "en": "Gene"
+    },
+    "definition": {
+      "kk": "Функциялық өнім туралы ақпарат беретін геном бөлігі.",
+      "zh": "编码功能产物的基因组区段。",
+      "en": "A genomic region specifying a functional product."
+    },
+    "area": "genetics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Gene",
+    "related": ["genome"],
+    "papers": ["genetics-reading"]
+  },
+  {
+    "id": "genome",
+    "name": {
+      "kk": "Геном",
+      "zh": "基因组",
+      "en": "Genome"
+    },
+    "definition": {
+      "kk": "Ағзаның толық генетикалық материалы.",
+      "zh": "一个生物体的全部遗传物质。",
+      "en": "The complete genetic material of an organism."
+    },
+    "area": "genetics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Genome",
+    "related": ["allele"],
+    "papers": ["genetics-reading"]
+  },
+  {
+    "id": "allele",
+    "name": {
+      "kk": "Аллель",
+      "zh": "等位基因",
+      "en": "Allele"
+    },
+    "definition": {
+      "kk": "Белгілі локустағы тізбек нұсқасы.",
+      "zh": "同一基因座上的序列变体。",
+      "en": "A sequence variant at a particular locus."
+    },
+    "area": "genetics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Allele",
+    "related": ["chromosome"],
+    "papers": ["genetics-reading"]
+  },
+  {
+    "id": "chromosome",
+    "name": {
+      "kk": "Хромосома",
+      "zh": "染色体",
+      "en": "Chromosome"
+    },
+    "definition": {
+      "kk": "Генетикалық материалды ұйымдастыратын құрылым.",
+      "zh": "组织和承载遗传物质的结构。",
+      "en": "A structure that organizes genetic material."
+    },
+    "area": "genetics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Chromosome",
+    "related": ["dna"],
+    "papers": ["genetics-reading"]
+  },
+  {
+    "id": "stem-cell",
+    "name": {
+      "kk": "Бағаналы жасуша",
+      "zh": "干细胞",
+      "en": "Stem cell"
+    },
+    "definition": {
+      "kk": "Өзін жаңартып, маманданған жасушалар түзе алады.",
+      "zh": "能自我更新并分化的细胞。",
+      "en": "A cell capable of self-renewal and differentiation."
+    },
+    "area": "cell",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Stem%20cell",
+    "related": ["differentiation"],
+    "papers": ["cell-reading"]
+  },
+  {
+    "id": "differentiation",
+    "name": {
+      "kk": "Жіктелу",
+      "zh": "分化",
+      "en": "Differentiation"
+    },
+    "definition": {
+      "kk": "Жасушаның мамандану үдерісі.",
+      "zh": "细胞获得专门功能的过程。",
+      "en": "The process by which a cell specializes."
+    },
+    "area": "cell",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Differentiation",
+    "related": ["nucleus"],
+    "papers": ["cell-reading"]
+  },
+  {
+    "id": "nucleus",
+    "name": {
+      "kk": "Ядро",
+      "zh": "细胞核",
+      "en": "Nucleus"
+    },
+    "definition": {
+      "kk": "Эукариот жасушасында хромосомаларды қоршайтын бөлім.",
+      "zh": "真核细胞中容纳染色体的区室。",
+      "en": "The compartment housing chromosomes in a eukaryotic cell."
+    },
+    "area": "cell",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Nucleus",
+    "related": ["pluripotency"],
+    "papers": ["cell-reading"]
+  },
+  {
+    "id": "pluripotency",
+    "name": {
+      "kk": "Плюрипотенттілік",
+      "zh": "多能性",
+      "en": "Pluripotency"
+    },
+    "definition": {
+      "kk": "Үш ұрық жапырақшасының жасушаларын түзу қабілеті.",
+      "zh": "分化为三个胚层细胞的能力。",
+      "en": "Capacity to form cell types of all three germ layers."
+    },
+    "area": "cell",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Pluripotency",
+    "related": ["fibroblast"],
+    "papers": ["cell-reading"]
+  },
+  {
+    "id": "fibroblast",
+    "name": {
+      "kk": "Фибробласт",
+      "zh": "成纤维细胞",
+      "en": "Fibroblast"
+    },
+    "definition": {
+      "kk": "Дәнекер тін матриксін түзетін жасуша.",
+      "zh": "生成结缔组织基质的细胞。",
+      "en": "A cell that produces connective tissue matrix."
+    },
+    "area": "cell",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Fibroblast",
+    "related": ["stem-cell"],
+    "papers": ["cell-reading"]
+  },
+  {
+    "id": "feedback",
+    "name": {
+      "kk": "Кері байланыс",
+      "zh": "反馈",
+      "en": "Feedback"
+    },
+    "definition": {
+      "kk": "Жүйе шығысының өз қызметіне ықпалы.",
+      "zh": "系统输出对自身活动的影响。",
+      "en": "Influence of a system's output on its activity."
+    },
+    "area": "synthetic",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Feedback",
+    "related": ["model"],
+    "papers": ["synthetic-reading"]
+  },
+  {
+    "id": "model",
+    "name": {
+      "kk": "Модель",
+      "zh": "模型",
+      "en": "Model"
+    },
+    "definition": {
+      "kk": "Құбылыстың ықшамдалған бейнесі.",
+      "zh": "对现象的简化表示。",
+      "en": "A simplified representation of a phenomenon."
+    },
+    "area": "synthetic",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Model",
+    "related": ["module"],
+    "papers": ["synthetic-reading"]
+  },
+  {
+    "id": "module",
+    "name": {
+      "kk": "Модуль",
+      "zh": "模块",
+      "en": "Module"
+    },
+    "definition": {
+      "kk": "Жүйенің белгілі қызмет атқаратын бөлігі.",
+      "zh": "系统中执行特定功能的单元。",
+      "en": "A system component with a defined function."
+    },
+    "area": "synthetic",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Module",
+    "related": ["regulation"],
+    "papers": ["synthetic-reading"]
+  },
+  {
+    "id": "regulation",
+    "name": {
+      "kk": "Реттелу",
+      "zh": "调控",
+      "en": "Regulation"
+    },
+    "definition": {
+      "kk": "Биологиялық белсенділіктің басқарылуы.",
+      "zh": "对生物活动的控制。",
+      "en": "Control of biological activity."
+    },
+    "area": "synthetic",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Regulation",
+    "related": ["transcription"],
+    "papers": ["synthetic-reading"]
+  },
+  {
+    "id": "transcription",
+    "name": {
+      "kk": "Транскрипция",
+      "zh": "转录",
+      "en": "Transcription"
+    },
+    "definition": {
+      "kk": "ДНҚ ақпаратының РНҚ-ға көшірілуі.",
+      "zh": "依照 DNA 模板合成 RNA 的过程。",
+      "en": "Production of RNA from a DNA template."
+    },
+    "area": "synthetic",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Transcription",
+    "related": ["feedback"],
+    "papers": ["synthetic-reading"]
+  },
+  {
+    "id": "protein",
+    "name": {
+      "kk": "Ақуыз",
+      "zh": "蛋白质",
+      "en": "Protein"
+    },
+    "definition": {
+      "kk": "Аминқышқыл қалдықтарынан құралған молекула.",
+      "zh": "由氨基酸残基组成的生物大分子。",
+      "en": "A macromolecule composed of amino acid residues."
+    },
+    "area": "protein",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Protein",
+    "related": ["residue"],
+    "papers": ["protein-reading"]
+  },
+  {
+    "id": "residue",
+    "name": {
+      "kk": "Қалдық",
+      "zh": "残基",
+      "en": "Residue"
+    },
+    "definition": {
+      "kk": "Полимер тізбегіндегі мономер бірлігі.",
+      "zh": "聚合物链中的单体单元。",
+      "en": "A monomer unit within a polymer chain."
+    },
+    "area": "protein",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Residue",
+    "related": ["domain"],
+    "papers": ["protein-reading"]
+  },
+  {
+    "id": "domain",
+    "name": {
+      "kk": "Домен",
+      "zh": "结构域",
+      "en": "Domain"
+    },
+    "definition": {
+      "kk": "Ақуыздың құрылымдық немесе қызметтік бөлігі.",
+      "zh": "蛋白质中具有结构或功能特征的区域。",
+      "en": "A distinct structural or functional region of a protein."
+    },
+    "area": "protein",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Domain",
+    "related": ["enzyme"],
+    "papers": ["protein-reading"]
+  },
+  {
+    "id": "enzyme",
+    "name": {
+      "kk": "Фермент",
+      "zh": "酶",
+      "en": "Enzyme"
+    },
+    "definition": {
+      "kk": "Реакцияны жылдамдататын биологиялық катализатор.",
+      "zh": "加速反应的生物催化剂。",
+      "en": "A biological catalyst that accelerates a reaction."
+    },
+    "area": "protein",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Enzyme",
+    "related": ["ligand"],
+    "papers": ["protein-reading"]
+  },
+  {
+    "id": "ligand",
+    "name": {
+      "kk": "Лиганд",
+      "zh": "配体",
+      "en": "Ligand"
+    },
+    "definition": {
+      "kk": "Нысана молекуламен байланысатын бөлшек.",
+      "zh": "与目标分子结合的分子或离子。",
+      "en": "A molecule or ion that binds a target."
+    },
+    "area": "protein",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Ligand",
+    "related": ["protein"],
+    "papers": ["protein-reading"]
+  },
+  {
+    "id": "alignment",
+    "name": {
+      "kk": "Тізбектерді туралау",
+      "zh": "序列比对",
+      "en": "Alignment"
+    },
+    "definition": {
+      "kk": "Тізбек орындарының сәйкестігін көрсету.",
+      "zh": "排列序列以比较对应位置。",
+      "en": "An arrangement that compares corresponding sequence positions."
+    },
+    "area": "bioinformatics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Alignment",
+    "related": ["database"],
+    "papers": ["bioinformatics-reading"]
+  },
+  {
+    "id": "database",
+    "name": {
+      "kk": "Дерекқор",
+      "zh": "数据库",
+      "en": "Database"
+    },
+    "definition": {
+      "kk": "Іздеуге болатын ұйымдасқан жазбалар жиыны.",
+      "zh": "可检索的结构化记录集合。",
+      "en": "An organized collection of retrievable records."
+    },
+    "area": "bioinformatics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Database",
+    "related": ["accession"],
+    "papers": ["bioinformatics-reading"]
+  },
+  {
+    "id": "accession",
+    "name": {
+      "kk": "Тіркеу нөмірі",
+      "zh": "登录号",
+      "en": "Accession"
+    },
+    "definition": {
+      "kk": "Дерекқор жазбасының тұрақты белгісі.",
+      "zh": "数据库记录的稳定标识。",
+      "en": "A stable identifier for a database record."
+    },
+    "area": "bioinformatics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Accession",
+    "related": ["annotation"],
+    "papers": ["bioinformatics-reading"]
+  },
+  {
+    "id": "annotation",
+    "name": {
+      "kk": "Аннотация",
+      "zh": "注释",
+      "en": "Annotation"
+    },
+    "definition": {
+      "kk": "Дерекке қосылған сипаттама.",
+      "zh": "附加于数据的描述信息。",
+      "en": "Descriptive information attached to data."
+    },
+    "area": "bioinformatics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Annotation",
+    "related": ["homology"],
+    "papers": ["bioinformatics-reading"]
+  },
+  {
+    "id": "homology",
+    "name": {
+      "kk": "Гомология",
+      "zh": "同源性",
+      "en": "Homology"
+    },
+    "definition": {
+      "kk": "Ортақ ата-тектен таралу қатынасы.",
+      "zh": "因共同祖先而产生的关系。",
+      "en": "A relationship of shared ancestry."
+    },
+    "area": "bioinformatics",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Homology",
+    "related": ["alignment"],
+    "papers": ["bioinformatics-reading"]
+  },
+  {
+    "id": "tissue",
+    "name": {
+      "kk": "Тін",
+      "zh": "组织",
+      "en": "Tissue"
+    },
+    "definition": {
+      "kk": "Үйлесімді қызмет атқаратын жасушалар мен матрикс.",
+      "zh": "协同发挥功能的细胞与基质集合。",
+      "en": "An organized ensemble of cells and matrix."
+    },
+    "area": "tissue",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Tissue",
+    "related": ["scaffold"],
+    "papers": ["tissue-reading"]
+  },
+  {
+    "id": "scaffold",
+    "name": {
+      "kk": "Қаңқа",
+      "zh": "支架",
+      "en": "Scaffold"
+    },
+    "definition": {
+      "kk": "Жасушаларды ұстап тұратын құрылым.",
+      "zh": "支撑细胞的结构。",
+      "en": "A structure providing physical support for cells."
+    },
+    "area": "tissue",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Scaffold",
+    "related": ["extracellular-matrix"],
+    "papers": ["tissue-reading"]
+  },
+  {
+    "id": "extracellular-matrix",
+    "name": {
+      "kk": "Жасушадан тыс матрикс",
+      "zh": "细胞外基质",
+      "en": "Extracellular matrix"
+    },
+    "definition": {
+      "kk": "Жасуша сыртындағы молекулалар торы.",
+      "zh": "细胞外部的分子网络。",
+      "en": "A network of molecules outside cells."
+    },
+    "area": "tissue",
+    "synonyms": ["ECM"],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Extracellular%20matrix",
+    "related": ["collagen"],
+    "papers": ["tissue-reading"]
+  },
+  {
+    "id": "collagen",
+    "name": {
+      "kk": "Коллаген",
+      "zh": "胶原蛋白",
+      "en": "Collagen"
+    },
+    "definition": {
+      "kk": "Дәнекер тіндегі құрылымдық ақуыздар тобы.",
+      "zh": "结缔组织中的一类结构蛋白。",
+      "en": "A family of structural proteins in connective tissues."
+    },
+    "area": "tissue",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Collagen",
+    "related": ["biomaterial"],
+    "papers": ["tissue-reading"]
+  },
+  {
+    "id": "biomaterial",
+    "name": {
+      "kk": "Биоматериал",
+      "zh": "生物材料",
+      "en": "Biomaterial"
+    },
+    "definition": {
+      "kk": "Биологиялық жүйемен әрекеттесуге арналған материал.",
+      "zh": "设计用于与生物系统相互作用的材料。",
+      "en": "A material intended to interact with a biological system."
+    },
+    "area": "tissue",
+    "synonyms": [],
+    "source": "https://www.ncbi.nlm.nih.gov/mesh/?term=Biomaterial",
+    "related": ["tissue"],
+    "papers": ["tissue-reading"]
+  }
+]

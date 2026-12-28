@@ -1,0 +1,164 @@
+---
+import Layout from '../../components/Layout.astro'
+import Home from '../../components/Home.astro'
+import Browse, { BookmarkButton } from '../../components/Browse'
+import Reader from '../../components/Reader'
+import { catalog, areas, terms, langs } from '../../lib/catalog.mjs'
+import { prepareSections } from '../../lib/sections.mjs'
+import { citations } from '../../lib/citations.mjs'
+
+import { labels, href, base, cfg, type Lang } from '../../lib/ui'
+export function getStaticPaths() {
+  const docs = catalog()
+  return langs.flatMap((lang) =>
+    [
+      undefined,
+      'library',
+      'areas',
+      'lexicon',
+      'collection',
+      'about',
+      'search',
+      ...docs.map((p) => 'library/' + p.id),
+      ...areas.map((a) => 'areas/' + a.id),
+      ...terms.map((t) => 'lexicon/' + t.id),
+    ].map((path) => ({ params: { lang, path } })),
+  )
+}
+const lang = Astro.params.lang as Lang,
+  path = Astro.params.path || '',
+  [mode, id] = path.split('/'),
+  t = labels[lang],
+  all = catalog(),
+  papers = all.map(({ bodies, ...p }) => ({
+    ...p,
+    available: langs.filter((l) =>
+      bodies[l]
+        .split(/<!-- segment: [a-z0-9-]+ -->/)
+        .some((part) => part.trim() && part.trim() !== '[translation-missing]'),
+    ),
+  })),
+  p = all.find((x) => x.id === id),
+  area = areas.find((a) => mode === 'areas' && a.id === id),
+  term = terms.find((x) => mode === 'lexicon' && x.id === id)
+const title =
+  p?.title[lang] || area?.name[lang] || term?.name[lang] || t[mode || 'home']
+const sections = p ? await prepareSections(p) : []
+---
+
+<Layout
+  {lang}
+  {path}
+  {title}
+  desc={p?.abstract?.[lang] || term?.definition?.[lang]}
+  article={p}
+>
+  {!path ? (
+    <Home {lang} {papers} />
+  ) : (
+    <div class="page shell">
+      <p class="crumb">
+        <a href={href(lang)}>{t.home}</a>　/　
+        <a href={href(lang, mode)}>{t[mode]}</a>
+        {id ? '　/　' + title : ''}
+      </p>
+      {!p && (
+        <>
+          <div class="eyebrow">
+            <i></i>
+            {cfg.brand.name}
+          </div>
+          <h1>{title}</h1>
+        </>
+      )}
+      {p ? (
+        <Reader
+          client:load
+          p={papers.find((x) => x.id === id)}
+          {lang}
+          {sections}
+          cites={citations(p)}
+          related={papers
+            .filter((x) => x.id !== id)
+            .sort(
+              (a, b) => Number(b.area === p.area) - Number(a.area === p.area),
+            )
+            .slice(0, 2)}
+        />
+      ) : term ? (
+        <section class="panel">
+          <div class="toolbar">
+            <BookmarkButton client:load term id={term.id} {lang} />
+            <button data-copy={Object.values(term.name).join(' / ')}>
+              {t.copy}
+            </button>
+            <span role="status" id="copyStatus"></span>
+          </div>
+          {langs.map((l) => (
+            <section lang={l}>
+              <h3>{term.name[l]}</h3>
+              <p>{term.definition[l]}</p>
+            </section>
+          ))}
+          <a class="textLink" href={term.source}>
+            {t.source} ↗
+          </a>
+          <h3>{t.related}</h3>
+          {term.related.map((id) => (
+            <a class="lineItem" href={href(lang, 'lexicon/' + id)}>
+              {terms.find((x) => x.id === id)?.name[lang]}
+            </a>
+          ))}
+          {papers
+            .filter((p) => p.terms.includes(term.id))
+            .map((p) => (
+              <a class="lineItem" href={href(lang, 'library/' + p.id)}>
+                {p.title[lang]}
+              </a>
+            ))}
+        </section>
+      ) : mode === 'areas' && !area ? (
+        <div class="areaGrid">
+          {areas.map((a) => (
+            <a class="areaCard" href={href(lang, 'areas/' + a.id)}>
+              <img
+                src={base + 'assets/categories/category-' + a.id + '.webp'}
+                alt=""
+              />
+              <div>{a.name[lang]} ↗</div>
+            </a>
+          ))}
+        </div>
+      ) : mode === 'about' ? (
+        <section class="panel">
+          <h2>{cfg.seo.name}</h2>
+          <p>{t.slogan}</p>
+          <p>
+            {t.comment} · {t.review}
+          </p>
+          {langs.map((l) => (
+            <p lang={l}>{labels[l].note}</p>
+          ))}
+          <a class="textLink" href={cfg.footer.university}>
+            Al-Farabi Kazakh National University ↗
+          </a>
+        </section>
+      ) : (
+        <Browse client:load {mode} {lang} {papers} area={area?.id} />
+      )}
+    </div>
+  )}
+</Layout>
+<script>
+  document
+    .querySelector('[data-copy]')
+    ?.addEventListener('click', async (e) => {
+      const s = (e.currentTarget as HTMLElement).dataset.copy
+      try {
+        await navigator.clipboard.writeText(s)
+        document.querySelector('#copyStatus').textContent = '✓'
+      } catch {
+        document.querySelector('#copyStatus').textContent = s
+      }
+    })
+</script>

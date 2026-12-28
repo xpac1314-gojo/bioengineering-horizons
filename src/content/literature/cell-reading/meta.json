@@ -1,0 +1,48 @@
+{
+  "id": "cell-reading",
+  "status": "published",
+  "title": {
+    "kk": "Жасушалық күйдің өзгеруі",
+    "zh": "细胞身份如何改变",
+    "en": "Rethinking cell identity"
+  },
+  "original": "Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors",
+  "authors": [
+    "Kazutoshi Takahashi",
+    "Shinya Yamanaka"
+  ],
+  "area": "cell",
+  "type": "article",
+  "kind": "student-commentary",
+  "journal": "Cell",
+  "date": "2006-08-25",
+  "added": "2026-12-28",
+  "doi": "10.1016/j.cell.2006.07.024",
+  "source": "https://doi.org/10.1016/j.cell.2006.07.024",
+  "volume": "126",
+  "issue": "4",
+  "pages": "663–676",
+  "license": "unconfirmed",
+  "oa": "free",
+  "cover": "assets/categories/category-cell.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Cell Engineering"
+  ],
+  "terms": [
+    "stem-cell",
+    "differentiation",
+    "nucleus",
+    "pluripotency",
+    "fibroblast"
+  ],
+  "featured": true,
+  "abstract": {
+    "kk": "Мақала маманданған тышқан жасушаларының күйін зерттейді.",
+    "zh": "研究讨论已分化小鼠细胞的身份是否可以改变。",
+    "en": "This study asks whether differentiated mouse cells can change identity."
+  }
+}

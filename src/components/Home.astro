@@ -1,0 +1,221 @@
+---
+import {
+  ArrowUpRight,
+  ArrowRight,
+  BookOpen,
+  Search,
+  Layers3,
+  BookMarked,
+  Languages,
+  ScanLine,
+} from 'lucide-react'
+import { base, href, labels, cfg, type Lang } from '../lib/ui'
+import { areas, terms } from '../lib/catalog.mjs'
+const { lang, papers } = Astro.props as { lang: Lang; papers: any[] }
+const t = labels[lang],
+  feat = papers
+    .filter((p) => p.featured)
+    .sort((a, b) =>
+      a.area === 'genetics' ? -1 : b.area === 'genetics' ? 1 : 0,
+    )
+    .slice(0, cfg.home.featured),
+  latest = [...papers]
+    .sort((a, b) => b.added.localeCompare(a.added))
+    .slice(0, cfg.home.recent)
+---
+
+<section class="hero">
+  <div class="shell heroInner">
+    <div class="heroCopy">
+      <div class="eyebrow">
+        <i></i>
+        {t.tag}
+      </div>
+      <h1>
+        Bioengineering
+        <br />
+        <em>Horizons</em>
+        <span>.</span>
+      </h1>
+      <p>{t.slogan}</p>
+      <div class="heroBtns">
+        <a class="primary" href={href(lang, 'library')}>
+          <BookOpen size={17} />
+          {t.browse}
+          <ArrowRight size={16} />
+        </a>
+        <a class="secondary" href={href(lang, 'lexicon')}>
+          {t.lexicon}
+          <ArrowUpRight size={15} />
+        </a>
+      </div>
+      <div class="metrics">
+        {[
+          [BookMarked, papers.length, t.papers],
+          [Layers3, areas.length, t.areas],
+          [Languages, 3, t.languages],
+        ].map(([Icon, n, label]: any) => (
+          <span>
+            <Icon size={15} />
+            <b>{n}</b> {label}
+          </span>
+        ))}
+      </div>
+    </div>
+    <figure class="specimen" data-period={cfg.dna.period}>
+      <div class="specTop">
+        <span>FIG. 01</span>
+        <span>MOLECULAR ATLAS</span>
+      </div>
+      <img
+        class="mol"
+        src={base + 'assets/hero/hero-dna.webp'}
+        width="680"
+        height="432"
+        alt={t.diagram}
+      />
+      <div class="threeHost"></div>
+      <button class="tryDNA" aria-label={t.diagram + ' 3D'}>
+        3D ↻
+      </button>
+      <figcaption>
+        <ScanLine size={16} />
+        {t.diagram}
+        <span class="scale"></span>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+<div class="shell">
+  <form class="searchBar" action={href(lang, 'search')}>
+    <Search size={22} />
+    <input name="q" aria-label={t.search} placeholder={t.placeholder} />
+    <button>
+      {t.search}
+      <ArrowRight size={15} />
+    </button>
+  </form>
+  <section class="section">
+    <div class="sectionTitle">
+      <div>
+        <div class="eyebrow">
+          <i></i>RESEARCH INDEX
+        </div>
+        <h2>{t.areas}</h2>
+      </div>
+      <a class="textLink" href={href(lang, 'areas')}>
+        {t.all}
+        <ArrowRight size={16} />
+      </a>
+    </div>
+    <div class="areaGrid">
+      {areas.map((a) => (
+        <a class="areaCard" href={href(lang, 'areas/' + a.id)}>
+          <img
+            loading="lazy"
+            width="480"
+            height="190"
+            src={base + 'assets/categories/category-' + a.id + '.webp'}
+            alt=""
+          />
+          <div>
+            {a.name[lang]}
+            <ArrowUpRight size={15} />
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="section">
+    <div class="sectionTitle">
+      <div>
+        <div class="eyebrow">
+          <i></i>EDITOR’S SELECTION
+        </div>
+        <h2>{t.featured}</h2>
+      </div>
+      <a class="textLink" href={href(lang, 'library')}>
+        {t.all}
+        <ArrowRight size={16} />
+      </a>
+    </div>
+    <div class="features">
+      {feat.map((p, i) => (
+        <a href={href(lang, 'library/' + p.id)} class={'feature f' + i}>
+          <small>
+            {areas.find((a) => a.id === p.area).name[lang]} ·{' '}
+            {p.date.slice(0, 4)}
+          </small>
+          <h3>{p.title[lang]}</h3>
+          <p>
+            {p.journal} · {p.authors[0]}
+          </p>
+        </a>
+      ))}
+    </div>
+  </section>
+  <section class="section">
+    <h2>{t.latest}</h2>
+    {latest.map((p) => (
+      <a class="lineItem" href={href(lang, 'library/' + p.id)}>
+        <span>{p.title[lang]}</span>
+        <small>
+          {p.journal} · {p.date.slice(0, 4)}
+        </small>
+        <ArrowUpRight size={16} />
+      </a>
+    ))}
+  </section>
+  <div class="endGrid">
+    <section>
+      <Languages />
+      <h2>{t.bridge}</h2>
+      <p>Қазақша · 中文 · English</p>
+      <a
+        class="textLink"
+        href={
+          href(lang, feat[0] ? 'library/' + feat[0].id : 'library') +
+          '?parallel=1'
+        }
+      >
+        {t.parallel} →
+      </a>
+    </section>
+    {cfg.lexicon.daily && (
+      <section id="daily">
+        <div class="eyebrow">{t.daily}</div>
+        <h2>{terms[0].name[lang]}</h2>
+        <p>{terms[0].definition[lang]}</p>
+        <a class="textLink" href={href(lang, 'lexicon/' + terms[0].id)}>
+          {t.more} →
+        </a>
+      </section>
+    )}
+  </div>
+</div>
+<script>
+  import { animateDNA } from '../lib/dna'
+  import terms from '../data/terms.json'
+  import { href, type Lang } from '../lib/ui'
+  const lang = document.documentElement.lang as Lang,
+    now = new Date(),
+    term =
+      terms[
+        Math.floor(
+          Date.UTC(now.getFullYear(), now.getMonth(), now.getDate()) / 86400000,
+        ) % terms.length
+      ],
+    box = document.querySelector('#daily')
+  if (box) {
+    box.querySelector('h2').textContent = term.name[lang]
+    box.querySelector('p').textContent = term.definition[lang]
+    box.querySelector('a').href = href(lang, 'lexicon/' + term.id)
+  }
+  animateDNA()
+  document.querySelector('.tryDNA')?.addEventListener('click', async (e) => {
+    const button = e.currentTarget as HTMLButtonElement
+    button.disabled = true
+    await animateDNA(true)
+    button.hidden = true
+  })
+</script>

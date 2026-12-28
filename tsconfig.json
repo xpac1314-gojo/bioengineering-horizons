@@ -1,0 +1,1 @@
+{"extends":"astro/tsconfigs/base","compilerOptions":{"jsx":"react-jsx","resolveJsonModule":true,"allowJs":true,"checkJs":false},"exclude":["dist","node_modules","test-results","playwright-report"]}

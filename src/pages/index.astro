@@ -1,0 +1,39 @@
+---
+import { cfg, base, names } from '../lib/ui'
+---
+
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{cfg.seo.name}</title>
+    <script
+      is:inline
+      define:vars={{
+        base,
+        defaultLang: cfg.languages.default,
+        langs: cfg.languages.enabled,
+      }}
+    >
+      let lang
+      try {
+        lang = localStorage.getItem('bh.language')
+      } catch {}
+      if (!langs.includes(lang))
+        lang =
+          (navigator.languages || [navigator.language])
+            .map((l) => l.split('-')[0])
+            .find((l) => langs.includes(l)) || defaultLang
+      location.replace(base + lang + '/' + location.search + location.hash)
+    </script>
+  </head>
+  <body>
+    <h1>{cfg.seo.name}</h1>
+    {Object.entries(names).map(([l, n]) => (
+      <p>
+        <a href={base + l + '/'}>{n}</a>
+      </p>
+    ))}
+  </body>
+</html>

@@ -1,0 +1,48 @@
+{
+  "id": "genetics-reading",
+  "status": "published",
+  "title": {
+    "kk": "ДНҚ құрылысы және жұптасу",
+    "zh": "从碱基配对理解 DNA 结构",
+    "en": "Reading the double helix"
+  },
+  "original": "Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid",
+  "authors": [
+    "J. D. Watson",
+    "F. H. C. Crick"
+  ],
+  "area": "genetics",
+  "type": "article",
+  "kind": "student-commentary",
+  "journal": "Nature",
+  "date": "1953-04-25",
+  "added": "2026-12-28",
+  "doi": "10.1038/171737a0",
+  "source": "https://doi.org/10.1038/171737a0",
+  "volume": "171",
+  "issue": "4356",
+  "pages": "737–738",
+  "license": "unconfirmed",
+  "oa": "unknown",
+  "cover": "assets/categories/category-genetics.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Genetic Engineering"
+  ],
+  "terms": [
+    "dna",
+    "gene",
+    "genome",
+    "allele",
+    "chromosome"
+  ],
+  "featured": true,
+  "abstract": {
+    "kk": "ДНҚ моделінде екі тізбектің орналасуы ақпараттың көшірілуін түсіндіруге жол ашты.",
+    "zh": "双链模型把一个几何问题与一个遗传问题联系起来。一条链上的碱基排列如何约束另一条链？",
+    "en": "The double helix links a geometric question to inheritance. How does the arrangement on one strand constrain its partner?"
+  }
+}
