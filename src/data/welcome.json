@@ -1,0 +1,29 @@
+{
+  "en": {
+    "title": "Welcome to Bioengineering Horizons",
+    "paragraphs": [
+      "Bioengineering Horizons is a bilingual scientific platform dedicated to sharing the latest research, technological innovations and scientific achievements in bioengineering.",
+      "The website will regularly publish articles on biotechnology, genetic engineering, biodegradation, environmental biotechnology, biomedical engineering and sustainable development.",
+      "Our mission is to make scientific knowledge accessible in English and Kazakh, promote academic exchange and explore the future of bioengineering."
+    ],
+    "closing": "Explore science. Expand horizons. Shape the future."
+  },
+  "kk": {
+    "title": "Биоинженерия көкжиегіне қош келдіңіздер!",
+    "paragraphs": [
+      "«Биоинженерия көкжиегі» - биоинженерия саласындағы соңғы ғылыми зерттеулерді, технологиялық жаңалықтарды және ғылыми жетістіктерді таныстыруға арналған екі тілдегі ғылыми-ақпараттық платформа.",
+      "Сайтта биотехнология, гендік инженерия, биологиялық ыдырау, экологиялық биотехнология, биомедициналық инженерия және тұрақты даму бағыттарындағы ғылыми мақалалар тұрақты түрде жарияланады.",
+      "Біздің мақсатымыз - ғылыми ақпаратты қазақ және ағылшын тілдерінде қолжетімді ету, ғылыми білім алмасуды дамыту және биоинженерияның болашақ мүмкіндіктерін зерттеу."
+    ],
+    "closing": "Ғылымды зертте. Көкжиегіңді кеңейт. Болашақты қалыптастыр."
+  },
+  "zh": {
+    "title": "欢迎来到生物工程前沿",
+    "paragraphs": [
+      "生物工程前沿从哈萨克语和英语双语科普起步，分享生物工程领域的研究、技术创新与科学成果。",
+      "平台关注生物技术、基因工程、生物降解、环境生物技术、生物医学工程和可持续发展。",
+      "我们的目标是让更多读者用熟悉的语言获取科学知识，促进学术交流，共同探索生物工程的未来。"
+    ],
+    "closing": "探索科学，拓宽视野，塑造未来。"
+  }
+}

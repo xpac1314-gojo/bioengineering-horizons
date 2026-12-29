@@ -6,6 +6,7 @@ import Reader from '../../components/Reader'
 import { catalog, areas, terms, langs } from '../../lib/catalog.mjs'
 import { prepareSections } from '../../lib/sections.mjs'
 import { citations } from '../../lib/citations.mjs'
+import welcome from '../../data/welcome.json'
 
 import { labels, href, base, cfg, type Lang } from '../../lib/ui'
 export function getStaticPaths() {
@@ -131,8 +132,12 @@ const sections = p ? await prepareSections(p) : []
         </div>
       ) : mode === 'about' ? (
         <section class="panel">
-          <h2>{cfg.seo.name}</h2>
-          <p>{t.slogan}</p>
+          <h2>{welcome[lang].title}</h2>
+          {welcome[lang].paragraphs.map(paragraph => <p>{paragraph}</p>)}
+          <p><strong>{welcome[lang].closing}</strong></p>
+          <a class="textLink" href={base+'assets/handouts/welcome.pdf'}>
+            {{kk:'Қош келдіңіздер · PDF',zh:'双语欢迎词 · PDF',en:'Bilingual welcome · PDF'}[lang]} ↗
+          </a>
           <p>
             {t.comment} · {t.review}
           </p>

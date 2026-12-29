@@ -33,6 +33,7 @@ export const meta = z.object({
     .string()
     .regex(/^assets\/(categories|literature)\/[a-z0-9-]+\.(webp|png|jpg)$/),
   credit: str,
+  handout: z.string().regex(/^[a-z0-9-]+\.pdf$/).optional(),
   scope: z.literal('commentary'),
   translator: str,
   review: z.enum(['student', 'reviewed']),

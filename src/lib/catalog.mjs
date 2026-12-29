@@ -26,6 +26,8 @@ export function catalog() {
       )
       if (p.id !== x.name || !fs.existsSync(path.join('public', p.cover)))
         throw Error('Invalid folder or cover: ' + x.name)
+      if (p.handout && !fs.existsSync(path.join('public/assets/handouts', p.handout)))
+        throw Error('Missing reading handout: ' + p.handout)
       const bodies = Object.fromEntries(
         langs.map((l) => [
           l,

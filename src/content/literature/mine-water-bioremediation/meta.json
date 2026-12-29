@@ -1,0 +1,58 @@
+{
+  "id": "mine-water-bioremediation",
+  "status": "published",
+  "title": {
+    "en": "Light-Assisted Bioremediation: A New Approach to Mine Water Pollution",
+    "kk": "Жарық көмегімен биологиялық тазарту: кеніш суларының ластануын азайтудың жаңа тәсілі",
+    "zh": "光辅助生物修复：矿山水污染治理的新思路"
+  },
+  "original": "Photoelectrons from photosensitive dissolved organic matter support microbial sulfate reduction in carbon-limited mine drainage",
+  "authors": [
+    "Lele He",
+    "Weiping Xiong",
+    "Huading Shi",
+    "Delong Meng",
+    "Hanbing Gao",
+    "Honghui Wu",
+    "Honglin Zhang",
+    "Hui Zi",
+    "Cheng Zhao",
+    "Zhaohui Yang",
+    "Yinping Xiang",
+    "Jiao Cao",
+    "Rui Xu"
+  ],
+  "area": "cell",
+  "type": "article",
+  "kind": "student-commentary",
+  "journal": "Nature Communications",
+  "date": "2026-12-07",
+  "added": "2026-12-29",
+  "doi": "10.1038/s41467-026-80412-z",
+  "source": "https://doi.org/10.1038/s41467-026-80412-z",
+  "volume": "17",
+  "issue": "1",
+  "pages": "12360",
+  "license": "CC BY 4.0",
+  "oa": "open",
+  "cover": "assets/categories/category-cell.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Bioengineering",
+    "bioremediation",
+    "mine drainage",
+    "sulfate-reducing bacteria",
+    "photoelectrons"
+  ],
+  "terms": [],
+  "featured": false,
+  "abstract": {
+    "en": "Acidic water from mining operations can contain large amounts of sulfate and dissolved metals. Bacteria offer a biological treatment option, but their activity may be limited when little usable organic carbon is available.",
+    "kk": "Кен өндіру кезінде пайда болатын қышқыл суларда сульфаттар мен еріген металдар көп болуы мүмкін. Бактериялар суды биологиялық тазартуға мүмкіндік береді, бірақ қолжетімді органикалық көміртек аз болғанда олардың белсенділігі төмендейді.",
+    "zh": "矿山排出的酸性水可能含有大量硫酸盐和溶解态金属。当水中可利用的有机碳较少时，微生物处理污染物的能力可能受限。"
+  },
+  "handout": "mine-water-bioremediation.pdf"
+}

@@ -1,0 +1,56 @@
+{
+  "id": "nylon-hydrolases-2026",
+  "status": "published",
+  "title": {
+    "en": "Enzymatic Nylon Recycling: A New Direction in Sustainable Bioengineering",
+    "kk": "Нейлонды ферменттер арқылы қайта өңдеу: тұрақты биоинженерияның жаңа бағыты",
+    "zh": "尼龙的酶法回收：可持续生物工程的新方向"
+  },
+  "original": "Kinetics and structural analyses of three nylon hydrolases suggest determinants of substrate- and product-selectivity",
+  "authors": [
+    "Nikolas Capra",
+    "Célestin Bourgery",
+    "Jerry M. Parks",
+    "Dana L. Carper",
+    "John F. Cahill",
+    "Joshua K. Michener",
+    "Flora Meilleur"
+  ],
+  "area": "protein",
+  "type": "article",
+  "kind": "student-commentary",
+  "journal": "Communications Chemistry",
+  "date": "2026-12-11",
+  "added": "2026-12-29",
+  "doi": "10.1038/s42004-026-02286-y",
+  "source": "https://doi.org/10.1038/s42004-026-02286-y",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "license": "CC BY 4.0",
+  "oa": "open",
+  "cover": "assets/categories/category-protein.webp",
+  "credit": "BIOHORIZONS · procedural illustration",
+  "scope": "commentary",
+  "translator": "BIOHORIZONS",
+  "review": "student",
+  "keywords": [
+    "Bioengineering",
+    "enzyme engineering",
+    "nylon",
+    "biodegradation",
+    "polymer recycling",
+    "environmental biotechnology"
+  ],
+  "terms": [
+    "enzyme",
+    "protein"
+  ],
+  "featured": false,
+  "abstract": {
+    "en": "Nylon is a synthetic polymer widely used in textiles, fishing nets, carpets and industrial materials. Its resistance to natural degradation makes nylon waste a significant environmental challenge.",
+    "kk": "Нейлон - тоқыма өнеркәсібінде, балық аулау торларын, кілемдер мен өнеркәсіптік материалдарды өндіруде кеңінен қолданылатын синтетикалық полимер. Оның табиғи ортада қиын ыдырауы нейлон қалдықтарын маңызды экологиялық мәселеге айналдырады.",
+    "zh": "尼龙广泛用于纺织品、渔网、地毯和工业材料。它耐用，却也难以在自然环境中降解。"
+  },
+  "handout": "nylon-hydrolases-2026.pdf"
+}

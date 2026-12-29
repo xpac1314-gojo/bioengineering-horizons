@@ -278,6 +278,9 @@ export default function Reader({ p, lang, sections, cites, related }) {
           ))}
       </div>
       <h3>{t.reference}</h3>
+      {p.handout && <p><a className="textLink" href={base+'assets/handouts/'+p.handout}>
+        {{kk:'Екі тілдегі ғылыми шолу (PDF)',zh:'阅读英哈双语导读（PDF）',en:'Read the bilingual research brief (PDF)'}[lang]} ↗
+      </a></p>}
       <a href={p.source}>{cites.APA} ↗</a>
       <h3>{t.related}</h3>
       {related.map((x) => (
